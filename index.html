@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Crumbs by Riya - Freshly Baked Happiness</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="container">
+            <div class="logo">Sweet Crumbs by Riya</div>
+            <div class="menu-toggle" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" onclick="closeMenu()">Home</a></li>
+                <li><a href="#about" onclick="closeMenu()">About</a></li>
+                <li><a href="#menu" onclick="closeMenu()">Menu</a></li>
+                <li><a href="#gallery" onclick="closeMenu()">Gallery</a></li>
+                <li><a href="#testimonials" onclick="closeMenu()">Reviews</a></li>
+                <li><a href="#contact" onclick="closeMenu()">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Sweet Crumbs by Riya</h1>
+            <p>Freshly Baked Happiness</p>
+            <a href="https://wa.me/919876543210?text=Hi!%20I%20would%20like%20to%20order%20from%20Sweet%20Crumbs"
+                class="btn">Order on WhatsApp</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <h2>About Sweet Crumbs</h2>
+        <div class="about-content">
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1556910110-a5a63dfd393c?w=600" alt="Baker Riya">
+            </div>
+            <div class="about-text">
+                <p>Hello! I'm Riya, and baking has been my passion since childhood. What started as making birthday
+                    cakes for family has blossomed into Sweet Crumbs, a home bakery where every creation is made with
+                    love and care.</p>
+                <p>At Sweet Crumbs, we believe in the magic of homemade goodness. Every cake, cupcake, and brownie is
+                    baked fresh to order in my spotlessly clean home kitchen, using premium ingredients and no
+                    preservatives. I take pride in maintaining the highest standards of hygiene, ensuring that each
+                    treat is not just delicious but also made in a safe, sanitized environment.</p>
+                <p>From classic favorites to custom creations, I pour my heart into every batch. When you order from
+                    Sweet Crumbs, you're not just getting baked goods—you're getting a piece of my passion, delivered
+                    fresh to your doorstep.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+        <h2>Our Delicious Menu</h2>
+        <div class="menu-grid">
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1614707267537-b85aaf00c4b7?w=400" alt="Cupcakes">
+                <div class="menu-info">
+                    <h3>Gourmet Cupcakes</h3>
+                    <p>Moist, fluffy cupcakes with buttercream frosting. Available in vanilla, chocolate, red velvet,
+                        and seasonal flavors.</p>
+                    <div class="price">₹80 each | ₹450 for 6</div>
+                </div>
+            </div>
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1558636508-e0db3814bd1d?w=400" alt="Custom Cakes">
+                <div class="menu-info">
+                    <h3>Custom Cakes</h3>
+                    <p>Personalized cakes for every occasion. From elegant to whimsical, we bring your vision to life
+                        with delicious flavors.</p>
+                    <div class="price">Starting at ₹800/kg</div>
+                </div>
+            </div>
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1607920591413-4ec007e70023?w=400" alt="Brownies">
+                <div class="menu-info">
+                    <h3>Fudgy Brownies</h3>
+                    <p>Rich, chocolatey brownies with a perfectly fudgy center. Also available with walnuts or as
+                        blondies.</p>
+                    <div class="price">₹350 per box (6 pieces)</div>
+                </div>
+            </div>
+            <div class="menu-item">
+                <img src="https://www.onceuponachef.com/images/2017/12/cheesecake-1200x1393.jpg?w=400"
+                    alt="Cheesecakes">
+                <div class="menu-info">
+                    <h3>Creamy Cheesecakes</h3>
+                    <p>Silky smooth cheesecakes with a buttery graham cracker crust. Classic, blueberry, or chocolate
+                        varieties.</p>
+                    <div class="price">₹600 (6-inch) | ₹950 (8-inch)</div>
+                </div>
+            </div>
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=400" alt="Cookies">
+                <div class="menu-info">
+                    <h3>Artisan Cookies</h3>
+                    <p>Crispy edges, chewy centers. Chocolate chip, oatmeal raisin, double chocolate, and seasonal
+                        specials.</p>
+                    <div class="price">₹280 per dozen</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <h2>Our Creations</h2>
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1576618148400-f54bed99fcfd?w=400" alt="Birthday cake">
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1557925923-cd4648e211a0?w=400" alt="Cupcake display">
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1571115177098-24ec42ed204d?w=400" alt="Wedding cake">
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=400" alt="Dessert table">
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1586985289688-ca3cf47d3e6e?w=400" alt="Chocolate cake">
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1550617931-e17a7b70dce2?w=400" alt="Macarons">
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <h2>What Our Customers Say</h2>
+        <div class="testimonial-grid">
+            <div class="testimonial">
+                <div class="stars">★★★★★</div>
+                <p>"Riya made the most stunning cake for my daughter's birthday! Not only was it beautiful, but it
+                    tasted absolutely divine. Everyone asked where we got it from. The chocolate ganache was to die
+                    for!"</p>
+                <h4>— Priya Sharma</h4>
+            </div>
+            <div class="testimonial">
+                <div class="stars">★★★★★</div>
+                <p>"I've ordered cupcakes multiple times for office events and they're always a hit! Fresh, perfectly
+                    moist, and the frosting is incredible. Plus, Riya is so accommodating with custom flavors and
+                    dietary needs."</p>
+                <h4>— Arjun Mehta</h4>
+            </div>
+            <div class="testimonial">
+                <div class="stars">★★★★★</div>
+                <p>"The cheesecake was heavenly! You can really taste the quality of ingredients and the care put into
+                    baking. It's wonderful to support a home baker who takes hygiene and quality so seriously. Highly
+                    recommend!"</p>
+                <h4>— Neha Kapoor</h4>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2>Get in Touch</h2>
+        <div class="contact-content">
+            <div class="contact-info">
+                <h3 style="color: var(--dark-brown); margin-bottom: 1.5rem;">Order Your Sweet Treats Today!</h3>
+                <div class="info-item">
+                    <strong>Phone:</strong>
+                    <span>+91 98765 43210</span>
+                </div>
+                <div class="info-item">
+                    <strong>Email:</strong>
+                    <span>hello@sweetcrumbs.in</span>
+                </div>
+                <div class="info-item">
+                    <strong>WhatsApp:</strong>
+                    <a href="https://wa.me/919876543210?text=Hi!%20I%20would%20like%20to%20order%20from%20Sweet%20Crumbs"
+                        style="color: #25D366; text-decoration: none;">Chat with us</a>
+                </div>
+                <div class="info-item">
+                    <strong>Location:</strong>
+                    <span>Indirapuram, Ghaziabad</span>
+                </div>
+                <p style="margin-top: 1.5rem; font-style: italic;">Orders require 48 hours advance notice. Delivery
+                    available across Ghaziabad and nearby areas.</p>
+            </div>
+            <div class="map">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14001.234567891234!2d77.37!3d28.64!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cfbf6b7e9f5a3%3A0x5f6b7e9f5a3b0cfb!2sIndirapuram%2C%20Ghaziabad%2C%20Uttar%20Pradesh!5e0!3m2!1sen!2sin!4v1234567890123!5m2!1sen!2sin"
+                    allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Sweet Crumbs by Riya. Made with love and butter. All rights reserved.</p>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/919876543210?text=Hi!%20I%20would%20like%20to%20order%20from%20Sweet%20Crumbs"
+        class="whatsapp-float" target="_blank">
+        💬
+    </a>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
